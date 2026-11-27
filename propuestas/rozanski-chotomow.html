@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mariusz Różański Mechanika Pojazdowa — Chotomów | Serwis i Nissan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#0d1016; --surface:#151b26; --border:#273144; --accent:#ef4444; --text:#f3f5f8; --muted:#9aa5b8; --green:#10b981; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .preview-bar { background:#1d2433; border-bottom:1px solid var(--border); padding:10px 18px; text-align:center; font-size:13px; color:#fca5a5; }
+    .preview-bar a { color:#fff; font-weight:700; margin-left:8px; }
+    .wrap { max-width:1020px; margin:0 auto; padding:0 20px; }
+    header { padding:68px 0 54px; text-align:center; background:radial-gradient(circle at 50% 0%, rgba(239,68,68,0.16), transparent 60%); }
+    .pill { display:inline-block; background:rgba(239,68,68,0.12); border:1px solid rgba(239,68,68,0.35); color:#fca5a5; padding:5px 14px; border-radius:999px; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-size:clamp(30px,4.8vw,46px); font-weight:800; letter-spacing:-1px; margin-bottom:14px; }
+    .sub { color:var(--muted); max-width:620px; margin:0 auto 28px; font-size:17px; }
+    .actions { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:13px 24px; border-radius:10px; font-weight:700; font-size:15px; text-decoration:none; border:none; cursor:pointer; }
+    .btn-primary { background:var(--accent); color:#fff; }
+    .btn-secondary { background:var(--surface); color:var(--text); border:1px solid var(--border); }
+    .section { padding:46px 0; }
+    h2 { font-size:26px; font-weight:800; margin-bottom:20px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:22px; }
+    .card h3 { font-size:17px; margin-bottom:8px; color:#fecaca; }
+    .card p { font-size:14px; color:var(--muted); }
+    .form-card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:28px; margin-top:20px; }
+    .form-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-bottom:16px; }
+    input, select { width:100%; padding:12px 14px; border-radius:10px; border:1px solid var(--border); background:var(--bg); color:#fff; font-size:14px; }
+    .ok { display:none; margin-top:16px; padding:14px; border-radius:10px; background:rgba(16,185,129,0.12); border:1px solid var(--green); color:#a7f3d0; font-size:14px; }
+    footer { border-top:1px solid var(--border); margin-top:42px; padding:34px 0 48px; color:var(--muted); font-size:14px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+    footer a { color:#fca5a5; text-decoration:none; font-weight:600; }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    ⚡ Darmowy projekt próbny przygotowany przez Diego Studio (juandiegohernandezangarita13@gmail.com)
+    <a href="../index.html">← Powrót do portfolio</a>
+  </div>
+  <div class="wrap">
+    <header>
+      <span class="pill">CHOTOMÓW • UL. DWORCOWA 7</span>
+      <h1>Mariusz Różański Mechanika Pojazdowa</h1>
+      <p class="sub">Mechanika pojazdowa, elektronika i elektryka samochodowa w Chotomowie. Kompleksowy serwis aut wszystkich marek — ze szczególnym doświadczeniem w obsłudze marki Nissan (w tym X-Trail).</p>
+      <div class="actions">
+        <a href="tel:+48696396605" class="btn btn-primary">📞 Zadzwoń: +48 696 396 605</a>
+        <a href="#wycena" class="btn btn-secondary">Umów wizytę / wycenę →</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>Zakres usług warsztatu</h2>
+      <div class="grid">
+        <div class="card"><h3>🚘 Specjalizacja Nissan (w tym X-Trail)</h3><p>Doświadczenie w serwisie mechanicznym i elektrycznym modeli Nissan oraz aut japońskich.</p></div>
+        <div class="card"><h3>🔧 Mechanika Pojazdowa</h3><p>Naprawy silników, hamulców, zawieszenia, układów napędowych i bieżąca eksploatacja.</p></div>
+        <div class="card"><h3>⚡ Elektronika i Elektryka</h3><p>Diagnostyka komputerowa, usuwanie usterek wiązek, czujników, alternatorów i rozruszników.</p></div>
+        <div class="card"><h3>🛠️ Przeglądy Okresowe</h3><p>Wymiana olejów, filtrów, płynów oraz kontrola stanu technicznego przed badaniem.</p></div>
+      </div>
+    </section>
+
+    <section id="wycena" class="section">
+      <h2>Umów wizytę lub wycenę</h2>
+      <div class="form-card">
+        <div class="form-grid">
+          <input id="carModel" type="text" placeholder="Marka i model (np. Nissan X-Trail)" />
+          <select id="serviceType">
+            <option>Serwis marki Nissan</option>
+            <option>Mechanika pojazdowa</option>
+            <option>Elektryka i elektronika</option>
+            <option>Przegląd / wymiana oleju</option>
+          </select>
+          <input id="clientContact" type="text" placeholder="Twój numer telefonu" />
+        </div>
+        <button class="btn btn-primary" id="btnSubmit">Wyślij zapytanie o termin</button>
+        <div class="ok" id="confirmMsg"></div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>Mariusz Różański Mechanika Pojazdowa</strong><br />
+        📍 ul. Dworcowa 7, 05-123 Chotomów<br />
+        🕒 Godziny otwarcia: Zadzwoń, aby umówić termin (+48 696 396 605)
+      </div>
+      <div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Mariusz+R%C3%B3%C5%BCa%C5%84ski+Mechanika+Pojazdowa+Dworcowa+7+Chotom%C3%B3w" target="_blank" rel="noopener">Otwórz w Google Maps →</a>
+      </div>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('btnSubmit').addEventListener('click', () => {
+      const car = document.getElementById('carModel').value.trim() || 'Samochód';
+      const srv = document.getElementById('serviceType').value;
+      const contact = document.getElementById('clientContact').value.trim() || 'Telefon kontaktowy';
+      const box = document.getElementById('confirmMsg');
+      box.style.display = 'block';
+      box.innerHTML = `✅ <strong>Podgląd zgłoszenia:</strong> Po uruchomieniu strony wiadomość trafia prosto na Twój telefon / e-mail z danymi: <strong>${car}</strong> • ${srv} • Kontakt: ${contact}.`;
+    });
+  </script>
+</body>
+</html>

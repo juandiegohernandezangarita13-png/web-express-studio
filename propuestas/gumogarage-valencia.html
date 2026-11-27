@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gumogarage — Taller Mecánico Multimarca en Valencia</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#0d1112; --surface:#151c1e; --border:#273438; --accent:#10b981; --text:#f2f6f5; --muted:#97a7a6; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',system-ui,sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .preview-bar { background:#182426; border-bottom:1px solid var(--border); padding:10px 18px; text-align:center; font-size:13px; color:#6ee7b7; }
+    .preview-bar a { color:#fff; font-weight:700; margin-left:8px; }
+    .wrap { max-width:1020px; margin:0 auto; padding:0 20px; }
+    header { padding:68px 0 54px; text-align:center; background:radial-gradient(circle at 50% 0%, rgba(16,185,129,0.16), transparent 60%); }
+    .pill { display:inline-block; background:rgba(16,185,129,0.12); border:1px solid rgba(16,185,129,0.35); color:#6ee7b7; padding:5px 14px; border-radius:999px; font-size:12px; font-weight:700; margin-bottom:16px; }
+    h1 { font-size:clamp(32px,5vw,50px); font-weight:800; letter-spacing:-1px; margin-bottom:14px; }
+    .sub { color:var(--muted); max-width:600px; margin:0 auto 28px; font-size:17px; }
+    .actions { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:13px 24px; border-radius:10px; font-weight:700; font-size:15px; text-decoration:none; border:none; cursor:pointer; }
+    .btn-primary { background:var(--accent); color:#052e22; }
+    .btn-secondary { background:var(--surface); color:var(--text); border:1px solid var(--border); }
+    .section { padding:46px 0; }
+    h2 { font-size:26px; font-weight:800; margin-bottom:20px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:22px; }
+    .card h3 { font-size:17px; margin-bottom:8px; color:#a7f3d0; }
+    .card p { font-size:14px; color:var(--muted); }
+    .form-card { background:var(--surface); border:1px solid var(--border); border-radius:16px; padding:28px; margin-top:20px; }
+    .form-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; margin-bottom:16px; }
+    input, select { width:100%; padding:12px 14px; border-radius:10px; border:1px solid var(--border); background:var(--bg); color:#fff; font-size:14px; }
+    .ok { display:none; margin-top:16px; padding:14px; border-radius:10px; background:rgba(16,185,129,0.12); border:1px solid var(--accent); color:#a7f3d0; font-size:14px; }
+    footer { border-top:1px solid var(--border); margin-top:42px; padding:34px 0 48px; color:var(--muted); font-size:14px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; }
+    footer a { color:#6ee7b7; text-decoration:none; font-weight:600; }
+  </style>
+</head>
+<body>
+  <div class="preview-bar">
+    ⚡ Borrador gratuito preparado por Diego Studio (juandiegohernandezangarita13@gmail.com)
+    <a href="../index.html">← Ver portafolio</a>
+  </div>
+  <div class="wrap">
+    <header>
+      <span class="pill">VALENCIA CAPITAL • C/ JOSÉ SOTO MICÓ, 43</span>
+      <h1>Gumogarage</h1>
+      <p class="sub">Taller mecánico multimarca en Valencia. Mantenimiento integral, reparaciones y revisiones rápidas con web propia y cita directa sin intermediarios.</p>
+      <div class="actions">
+        <a href="tel:+34963772805" class="btn btn-primary">📞 Llamar ahora: 96 377 28 05</a>
+        <a href="#presupuesto" class="btn btn-secondary">Pedir cita previa →</a>
+      </div>
+    </header>
+
+    <section class="section">
+      <h2>Servicios multimarca</h2>
+      <div class="grid">
+        <div class="card"><h3>🔧 Mecánica Multimarca</h3><p>Reparación de motor, frenos, suspensión, correas de distribución y embragues.</p></div>
+        <div class="card"><h3>🛢️ Mantenimiento Integral</h3><p>Revisiones periódicas de aceite, filtros y fluidos conservando la garantía del fabricante.</p></div>
+        <div class="card"><h3>💻 Diagnosis Avanzada</h3><p>Lectura de códigos de error, electrónica de motor y comprobación de sistemas de seguridad.</p></div>
+        <div class="card"><h3>✅ Puesta a Punto ITV</h3><p>Revisión completa de frenos, luces, neumáticos y emisiones para evitar rechazos en la ITV.</p></div>
+      </div>
+    </section>
+
+    <section id="presupuesto" class="section">
+      <h2>Solicitar cita o presupuesto</h2>
+      <div class="form-card">
+        <div class="form-grid">
+          <input id="carModel" type="text" placeholder="Marca y modelo (ej. Volkswagen Golf)" />
+          <select id="serviceType">
+            <option>Mantenimiento / Revisión</option>
+            <option>Reparación mecánica general</option>
+            <option>Diagnosis de avería</option>
+            <option>Revisión pre-ITV</option>
+          </select>
+          <input id="clientContact" type="text" placeholder="Tu teléfono o correo" />
+        </div>
+        <button class="btn btn-primary" id="btnSubmit">Enviar solicitud directa</button>
+        <div class="ok" id="confirmMsg"></div>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <strong>Gumogarage Valencia</strong><br />
+        📍 C/ José Soto Micó, 43, 46017 Valencia<br />
+        🕒 Lunes a Viernes: 08:30–13:30 y 15:00–19:00
+      </div>
+      <div>
+        <a href="https://www.google.com/maps/search/?api=1&query=Gumogarage+Calle+Jose+Soto+Mico+43+46017+Valencia" target="_blank" rel="noopener">Abrir en Google Maps →</a>
+      </div>
+    </footer>
+  </div>
+  <script>
+    document.getElementById('btnSubmit').addEventListener('click', () => {
+      const car = document.getElementById('carModel').value.trim() || 'Vehículo';
+      const srv = document.getElementById('serviceType').value;
+      const contact = document.getElementById('clientContact').value.trim() || 'Contacto directo';
+      const box = document.getElementById('confirmMsg');
+      box.style.display = 'block';
+      box.innerHTML = `✅ <strong>Vista previa de solicitud:</strong> Al activar esta web, la consulta llega al instante a <em>gumogarage@gmail.com</em> o WhatsApp con: <strong>${car}</strong> • ${srv} • Contacto: ${contact}.`;
+    });
+  </script>
+</body>
+</html>
