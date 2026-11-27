@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Diego Studio — Webs Profesionales en 24h para Negocios</title>
+  <meta name="description" content="Diseño web rápido, moderno y enfocado en captar clientes por WhatsApp y Google. Entrega en 24 horas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Diego<span>Studio</span></a>
+      <div class="nav-links">
+        <a href="#demos" data-i18n="nav_demos">Ejemplos en vivo</a>
+        <a href="#pricing" data-i18n="nav_pricing">Precios</a>
+        <a href="#process" data-i18n="nav_process">Cómo funciona</a>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button class="lang-btn active" data-lang="es">ES</button>
+          <button class="lang-btn" data-lang="pl">PL</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="badge" data-i18n="hero_badge">⚡ Entrega garantizada en 24 horas • Sin pagos mensuales</div>
+      <h1 data-i18n="hero_title">Convierte visitas de Google e Instagram en clientes reales con una web profesional</h1>
+      <p class="hero-sub" data-i18n="hero_sub">Diseñamos páginas rápidas, adaptadas al móvil y listas para recibir reservas y mensajes directos. Primero ves el resultado, luego pagas.</p>
+      <div class="hero-actions">
+        <a href="#demos" class="btn btn-primary" data-i18n="hero_cta1">Ver demos interactivas</a>
+        <a href="mailto:juandiegohernandezangarita13@gmail.com?subject=Quiero%20una%20web%20para%20mi%20negocio" class="btn btn-secondary" data-i18n="hero_cta2">Pedir borrador gratis</a>
+      </div>
+      <div class="trust-row">
+        <span data-i18n="trust_1">✓ 100% adaptable a móvil</span>
+        <span data-i18n="trust_2">✓ Botón directo a WhatsApp / Reservas</span>
+        <span data-i18n="trust_3">✓ Optimizada para Google Maps</span>
+      </div>
+    </div>
+  </header>
+
+  <section id="demos" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="demos_title">Ejemplos reales en vivo (haz clic para probar)</h2>
+        <p data-i18n="demos_sub">Cada demo es una web funcional que adaptamos a tu marca, fotos y servicios en menos de 24 horas.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card demo-card">
+          <div class="demo-thumb thumb-barber">
+            <span class="pill">BARBERÍA / ESTÉTICA</span>
+            <h3>Królewski Cut</h3>
+            <p>Estilo premium oscuro + selector de citas</p>
+          </div>
+          <div class="card-body">
+            <h4 data-i18n="demo1_title">Barbería &amp; Grooming</h4>
+            <p data-i18n="demo1_desc">Carta de servicios con precios claros, reservas instantáneas por WhatsApp y reseñas verificadas.</p>
+            <a href="demos/barberia.html" class="btn btn-outline full" data-i18n="btn_open_demo">Abrir demo en vivo →</a>
+          </div>
+        </article>
+
+        <article class="card demo-card">
+          <div class="demo-thumb thumb-clinic">
+            <span class="pill">SALUD / CLÍNICAS</span>
+            <h3>Clínica Nova</h3>
+            <p>Diseño médico de alta confianza + citas</p>
+          </div>
+          <div class="card-body">
+            <h4 data-i18n="demo2_title">Clínica Dental / Fisioterapia</h4>
+            <p data-i18n="demo2_desc">Estructura enfocada en transmitir confianza, listado de tratamientos, preguntas frecuentes y formulario rápido.</p>
+            <a href="demos/clinica.html" class="btn btn-outline full" data-i18n="btn_open_demo">Abrir demo en vivo →</a>
+          </div>
+        </article>
+
+        <article class="card demo-card">
+          <div class="demo-thumb thumb-bistro">
+            <span class="pill">GASTRONOMÍA / LOCAL</span>
+            <h3>Brasa &amp; Fuego</h3>
+            <p>Menú digital interactivo + reservas de mesa</p>
+          </div>
+          <div class="card-body">
+            <h4 data-i18n="demo3_title">Restaurante &amp; Cafetería</h4>
+            <p data-i18n="demo3_desc">Carta filtrable por categorías, horarios, ubicación directa en Google Maps y reserva en 2 clics.</p>
+            <a href="demos/restaurante.html" class="btn btn-outline full" data-i18n="btn_open_demo">Abrir demo en vivo →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="pricing_title">Precios claros, pago único</h2>
+        <p data-i18n="pricing_sub">Sin cuotas mensuales escondidas. Solo pagas cuando apruebas el diseño de tu negocio.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card price-card">
+          <div class="price-tier" data-i18n="tier1_name">Web Express</div>
+          <div class="price-val" data-i18n="tier1_price">€149 <span>/ pago único</span></div>
+          <ul class="feat-list">
+            <li data-i18n="t1_f1">Landing page profesional (1 página)</li>
+            <li data-i18n="t1_f2">Diseño móvil ultrarrápido</li>
+            <li data-i18n="t1_f3">Botón directo a WhatsApp y teléfono</li>
+            <li data-i18n="t1_f4">Mapa de ubicación y horarios</li>
+            <li data-i18n="t1_f5">Entrega en 24 horas</li>
+          </ul>
+          <a href="mailto:juandiegohernandezangarita13@gmail.com?subject=Plan%20Web%20Express%20(149%20EUR)" class="btn btn-outline full" data-i18n="btn_choose">Solicitar este plan</a>
+        </div>
+
+        <div class="card price-card featured">
+          <div class="popular-tag" data-i18n="popular_tag">MÁS VENDIDO</div>
+          <div class="price-tier" data-i18n="tier2_name">Negocio Completo</div>
+          <div class="price-val" data-i18n="tier2_price">€249 <span>/ pago único</span></div>
+          <ul class="feat-list">
+            <li data-i18n="t2_f1">Hasta 5 secciones + catálogo / precios</li>
+            <li data-i18n="t2_f2">Formulario de reservas / presupuestos</li>
+            <li data-i18n="t2_f3">SEO local optimizado para Google</li>
+            <li data-i18n="t2_f4">Conexión a tu dominio propio + SSL</li>
+            <li data-i18n="t2_f5">Entrega en 48 horas + 2 rondas de cambios</li>
+          </ul>
+          <a href="mailto:juandiegohernandezangarita13@gmail.com?subject=Plan%20Negocio%20Completo%20(249%20EUR)" class="btn btn-primary full" data-i18n="btn_choose">Solicitar este plan</a>
+        </div>
+
+        <div class="card price-card">
+          <div class="price-tier" data-i18n="tier3_name">Web + Automatización</div>
+          <div class="price-val" data-i18n="tier3_price">€399 <span>/ pago único</span></div>
+          <ul class="feat-list">
+            <li data-i18n="t3_f1">Todo lo del plan Negocio Completo</li>
+            <li data-i18n="t3_f2">Versión multi-idioma (ES / EN / PL)</li>
+            <li data-i18n="t3_f3">Registro automático de leads en Google Sheets</li>
+            <li data-i18n="t3_f4">Notificaciones instantáneas al correo/Telegram</li>
+            <li data-i18n="t3_f5">Soporte prioritario durante 30 días</li>
+          </ul>
+          <a href="mailto:juandiegohernandezangarita13@gmail.com?subject=Plan%20Web%20%2B%20Automatizacion%20(399%20EUR)" class="btn btn-outline full" data-i18n="btn_choose">Solicitar este plan</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2 data-i18n="proc_title">Cero riesgo: cómo trabajamos</h2>
+      </div>
+      <div class="grid-3">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h4 data-i18n="step1_t">Nos envías tu negocio</h4>
+          <p data-i18n="step1_d">Solo necesitamos el nombre de tu negocio, tu Instagram o Google Maps y tus servicios principales.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h4 data-i18n="step2_t">Ves una demo real en vivo</h4>
+          <p data-i18n="step2_d">En 24 horas recibes un enlace privado para probar tu nueva web en tu propio móvil antes de pagar.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h4 data-i18n="step3_t">Aprobación y publicación</h4>
+          <p data-i18n="step3_d">Ajustamos los detalles que quieras, conectamos tu dominio y quedas listo para recibir clientes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="logo">Diego<span>Studio</span></div>
+        <p class="footer-note" data-i18n="footer_note">Diseño web y automatizaciones para negocios locales y marcas digitales.</p>
+      </div>
+      <div class="footer-cta">
+        <a href="mailto:juandiegohernandezangarita13@gmail.com?subject=Consulta%20Web%20Profesional" class="btn btn-primary" data-i18n="footer_btn">Escribir por correo →</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      es: {
+        nav_demos: "Ejemplos en vivo",
+        nav_pricing: "Precios",
+        nav_process: "Cómo funciona",
+        hero_badge: "⚡ Entrega garantizada en 24 horas • Sin pagos mensuales",
+        hero_title: "Convierte visitas de Google e Instagram en clientes reales con una web profesional",
+        hero_sub: "Diseñamos páginas rápidas, adaptadas al móvil y listas para recibir reservas y mensajes directos. Primero ves el resultado, luego pagas.",
+        hero_cta1: "Ver demos interactivas",
+        hero_cta2: "Pedir borrador gratis",
+        trust_1: "✓ 100% adaptable a móvil",
+        trust_2: "✓ Botón directo a WhatsApp / Reservas",
+        trust_3: "✓ Optimizada para Google Maps",
+        demos_title: "Ejemplos reales en vivo (haz clic para probar)",
+        demos_sub: "Cada demo es una web funcional que adaptamos a tu marca, fotos y servicios en menos de 24 horas.",
+        demo1_title: "Barbería & Grooming",
+        demo1_desc: "Carta de servicios con precios claros, reservas instantáneas por WhatsApp y reseñas verificadas.",
+        demo2_title: "Clínica Dental / Fisioterapia",
+        demo2_desc: "Estructura enfocada en transmitir confianza, listado de tratamientos, preguntas frecuentes y formulario rápido.",
+        demo3_title: "Restaurante & Cafetería",
+        demo3_desc: "Carta filtrable por categorías, horarios, ubicación directa en Google Maps y reserva en 2 clics.",
+        btn_open_demo: "Abrir demo en vivo →",
+        pricing_title: "Precios claros, pago único",
+        pricing_sub: "Sin cuotas mensuales escondidas. Solo pagas cuando apruebas el diseño de tu negocio.",
+        tier1_name: "Web Express",
+        tier1_price: "€149 <span>/ pago único</span>",
+        t1_f1: "Landing page profesional (1 página)",
+        t1_f2: "Diseño móvil ultrarrápido",
+        t1_f3: "Botón directo a WhatsApp y teléfono",
+        t1_f4: "Mapa de ubicación y horarios",
+        t1_f5: "Entrega en 24 horas",
+        popular_tag: "MÁS VENDIDO",
+        tier2_name: "Negocio Completo",
+        tier2_price: "€249 <span>/ pago único</span>",
+        t2_f1: "Hasta 5 secciones + catálogo / precios",
+        t2_f2: "Formulario de reservas / presupuestos",
+        t2_f3: "SEO local optimizado para Google",
+        t2_f4: "Conexión a tu dominio propio + SSL",
+        t2_f5: "Entrega en 48 horas + 2 rondas de cambios",
+        tier3_name: "Web + Automatización",
+        tier3_price: "€399 <span>/ pago único</span>",
+        t3_f1: "Todo lo del plan Negocio Completo",
+        t3_f2: "Versión multi-idioma (ES / EN / PL)",
+        t3_f3: "Registro automático de leads en Google Sheets",
+        t3_f4: "Notificaciones instantáneas al correo/Telegram",
+        t3_f5: "Soporte prioritario durante 30 días",
+        btn_choose: "Solicitar este plan",
+        proc_title: "Cero riesgo: cómo trabajamos",
+        step1_t: "Nos envías tu negocio",
+        step1_d: "Solo necesitamos el nombre de tu negocio, tu Instagram o Google Maps y tus servicios principales.",
+        step2_t: "Ves una demo real en vivo",
+        step2_d: "En 24 horas recibes un enlace privado para probar tu nueva web en tu propio móvil antes de pagar.",
+        step3_t: "Aprobación y publicación",
+        step3_d: "Ajustamos los detalles que quieras, conectamos tu dominio y quedas listo para recibir clientes.",
+        footer_note: "Diseño web y automatizaciones para negocios locales y marcas digitales.",
+        footer_btn: "Escribir por correo →"
+      },
+      pl: {
+        nav_demos: "Przykłady na żywo",
+        nav_pricing: "Cennik",
+        nav_process: "Jak to działa",
+        hero_badge: "⚡ Gotowa strona w 24h • Bez abonamentu",
+        hero_title: "Zamień odwiedziny z Google i Instagrama w realnych klientów dzięki profesjonalnej stronie",
+        hero_sub: "Tworzymy szybkie strony mobilne gotowe do zbierania rezerwacji i zapytań. Najpierw widzisz gotowy projekt, potem płacisz.",
+        hero_cta1: "Zobacz dema na żywo",
+        hero_cta2: "Zamów bezpłatny projekt",
+        trust_1: "✓ 100% dopasowane do telefonów",
+        trust_2: "✓ Przycisk rezerwacji / WhatsApp / telefon",
+        trust_3: "✓ Zoptymalizowane pod Google Maps",
+        demos_title: "Przykłady działających stron (kliknij, aby przetestować)",
+        demos_sub: "Każde demo dostosowujemy do Twojej firmy, zdjęć i cennika w mniej niż 24 godziny.",
+        demo1_title: "Barber / Salon Urody",
+        demo1_desc: "Przejrzysty cennik usług, szybka rezerwacja wizyty jednym kliknięciem i opinie klientów.",
+        demo2_title: "Gabinet Stomatologiczny / Fizjo",
+        demo2_desc: "Czysty projekt budujący zaufanie, lista zabiegów, sekcja FAQ i szybki formularz kontaktowy.",
+        demo3_title: "Restauracja / Kawiarnia",
+        demo3_desc: "Interaktywne menu z kategoriami, godziny otwarcia, mapa dojazdu i rezerwacja stolika.",
+        btn_open_demo: "Otwórz demo na żywo →",
+        pricing_title: "Przejrzyste ceny, jednorazowa płatność",
+        pricing_sub: "Zero ukrytych opłat miesięcznych. Płacisz dopiero po akceptacji gotowej strony.",
+        tier1_name: "Strona Express",
+        tier1_price: "599 PLN <span>/ jednorazowo</span>",
+        t1_f1: "Profesjonalna strona wizytówka (One-Page)",
+        t1_f2: "Ultraszybka wersja mobilna",
+        t1_f3: "Przycisk telefonu i WhatsApp",
+        t1_f4: "Mapa Google i godziny otwarcia",
+        t1_f5: "Realizacja w 24 godziny",
+        popular_tag: "NAJCZĘŚCIEJ WYBIERANY",
+        tier2_name: "Pełna Strona Firmowa",
+        tier2_price: "999 PLN <span>/ jednorazowo</span>",
+        t2_f1: "Do 5 sekcji + interaktywny cennik / oferta",
+        t2_f2: "Formularz rezerwacji i wyceny",
+        t2_f3: "Lokalne SEO pod wyszukiwarkę Google",
+        t2_f4: "Podpięcie własnej domeny + certyfikat SSL",
+        t2_f5: "Realizacja w 48h + 2 rundy poprawek",
+        tier3_name: "Strona + Automatyzacja",
+        tier3_price: "1 599 PLN <span>/ jednorazowo</span>",
+        t3_f1: "Wszystko z pakietu Pełna Strona Firmowa",
+        t3_f2: "Wersja wielojęzyczna (PL / EN / ES)",
+        t3_f3: "Automatyczny zapis zapytań w Google Sheets",
+        t3_f4: "Natychmiastowe powiadomienia na e-mail/Telegram",
+        t3_f5: "Priorytetowe wsparcie przez 30 dni",
+        btn_choose: "Wybierz ten pakiet",
+        proc_title: "Zero ryzyka: jak działamy",
+        step1_t: "Wysyłasz dane firmy",
+        step1_d: "Wystarczy nazwa firmy, link do wizytówki Google lub Instagrama oraz główne usługi.",
+        step2_t: "Oglądasz gotowe demo",
+        step2_d: "W 24h otrzymujesz prywatny link do przetestowania strony na swoim telefonie przed płatnością.",
+        step3_t: "Akceptacja i publikacja",
+        step3_d: "Wprowadzamy ewentualne poprawki, podpinamy domenę i zaczynasz pozyskiwać klientów.",
+        footer_note: "Strony internetowe i automatyzacje dla lokalnych firm i marek online.",
+        footer_btn: "Napisz wiadomość →"
+      },
+      en: {
+        nav_demos: "Live Demos",
+        nav_pricing: "Pricing",
+        nav_process: "How it works",
+        hero_badge: "⚡ 24-Hour Delivery • Zero Monthly Fees",
+        hero_title: "Turn Google & Instagram visitors into paying customers with a high-converting website",
+        hero_sub: "Fast, mobile-first websites engineered for bookings, leads, and local SEO. Preview your live draft before paying.",
+        hero_cta1: "Explore Live Demos",
+        hero_cta2: "Request Free Draft",
+        trust_1: "✓ 100% Mobile-First Speed",
+        trust_2: "✓ One-Tap WhatsApp / Booking CTA",
+        trust_3: "✓ Local Google Maps SEO Ready",
+        demos_title: "Live interactive demos (click to test)",
+        demos_sub: "Every showcase below is a real interactive site we customize for your brand and services within 24 hours.",
+        demo1_title: "Barbershop & Grooming",
+        demo1_desc: "Luxury dark-mode service menu, instant WhatsApp appointment selector, and verified customer reviews.",
+        demo2_title: "Dental & Health Clinic",
+        demo2_desc: "Trust-focused medical layout, treatment cards, interactive FAQ, and fast appointment booking form.",
+        demo3_title: "Restaurant & Bistro",
+        demo3_desc: "Filterable digital menu, opening hours, Google Maps integration, and 2-click table reservations.",
+        btn_open_demo: "Open Live Demo →",
+        pricing_title: "Simple, one-time pricing",
+        pricing_sub: "No recurring agency retainers. Pay only once you approve your live preview.",
+        tier1_name: "Express Landing",
+        tier1_price: "$149 <span>/ one-time</span>",
+        t1_f1: "High-converting 1-page website",
+        t1_f2: "Ultra-fast mobile-first layout",
+        t1_f3: "Direct WhatsApp & Click-to-Call buttons",
+        t1_f4: "Google Maps & business hours",
+        t1_f5: "24-hour delivery",
+        popular_tag: "MOST POPULAR",
+        tier2_name: "Business Pro",
+        tier2_price: "$249 <span>/ one-time</span>",
+        t2_f1: "Up to 5 sections + interactive pricing/menu",
+        t2_f2: "Lead capture & booking form",
+        t2_f3: "On-page Local SEO setup",
+        t2_f4: "Custom domain + free SSL deployment",
+        t2_f5: "48-hour delivery + 2 revision rounds",
+        tier3_name: "Web + Automation",
+        tier3_price: "$399 <span>/ one-time</span>",
+        t3_f1: "Everything in Business Pro",
+        t3_f2: "Multi-language toggle (EN / ES / PL)",
+        t3_f3: "Auto-sync leads to Google Sheets",
+        t3_f4: "Instant email / Telegram lead alerts",
+        t3_f5: "30 days priority support",
+        btn_choose: "Choose this plan",
+        proc_title: "Zero-risk workflow",
+        step1_t: "Share your business",
+        step1_d: "Send your business name, Google Maps or Instagram link, and core services.",
+        step2_t: "Preview live in 24h",
+        step2_d: "Test your custom live site directly on your phone before paying anything.",
+        step3_t: "Approve & Go Live",
+        step3_d: "We apply any tweaks, connect your domain, and hand over full ownership.",
+        footer_note: "Fast websites & workflow automations for local businesses and digital brands.",
+        footer_btn: "Email to Get Started →"
+      }
+    };
+
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const lang = btn.dataset.lang;
+        document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        document.documentElement.lang = lang;
+        const dict = translations[lang];
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) el.innerHTML = dict[key];
+        });
+      });
+    });
+  </script>
+</body>
+</html>

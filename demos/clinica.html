@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clínica Dental Nova — Odontología Moderna (Demo)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --primary:#0284c7; --dark:#0f172a; --muted:#475569; --border:#e2e8f0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--dark); line-height:1.6; }
+    .topbar { background:var(--dark); color:#e0f2fe; padding:10px 20px; text-align:center; font-size:13px; }
+    .topbar a { color:#38bdf8; font-weight:700; margin-left:10px; }
+    .wrap { max-width:1020px; margin:0 auto; padding:0 20px; }
+    header { padding:68px 0 52px; display:grid; grid-template-columns:1.2fr 0.8fr; gap:32px; align-items:center; }
+    @media(max-width:780px){ header{ grid-template-columns:1fr; } }
+    .tag { display:inline-block; background:#e0f2fe; color:#0369a1; font-weight:700; font-size:12px; padding:5px 12px; border-radius:999px; margin-bottom:14px; }
+    h1 { font-size:clamp(30px,4.5vw,44px); font-weight:800; line-height:1.15; margin-bottom:16px; }
+    .lead { color:var(--muted); font-size:17px; margin-bottom:24px; }
+    .btn { display:inline-block; background:var(--primary); color:#fff; font-weight:700; padding:13px 24px; border-radius:10px; text-decoration:none; border:none; cursor:pointer; font-size:15px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:24px; box-shadow:0 6px 20px rgba(15,23,42,0.04); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; margin:24px 0 54px; }
+    input, select { width:100%; padding:11px 13px; border:1px solid var(--border); border-radius:10px; margin-bottom:12px; font-size:14px; }
+    .ok { display:none; margin-top:12px; padding:12px; border-radius:10px; background:#ecfdf5; border:1px solid #10b981; color:#065f46; font-size:13px; }
+    details { background:#fff; border:1px solid var(--border); border-radius:12px; padding:16px 18px; margin-bottom:10px; }
+    summary { font-weight:700; cursor:pointer; }
+    details p { color:var(--muted); margin-top:8px; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">⚡ DEMO INTERACTIVA — Adaptamos esta web a tu clínica o consultorio en 24h <a href="../index.html">← Volver al portafolio</a></div>
+  <div class="wrap">
+    <header>
+      <div>
+        <span class="tag">Primera valoración + radiografía digital</span>
+        <h1>Odontología sin dolor con tecnología 3D para toda la familia</h1>
+        <p class="lead">Implantes, ortodoncia invisible y estética dental con planes transparentes. Agenda tu primera cita en menos de 1 minuto.</p>
+        <div style="display:flex; gap:18px; flex-wrap:wrap; font-size:14px; font-weight:600; color:#0369a1;">
+          <span>✓ +12 años de experiencia</span>
+          <span>✓ Financiación sin intereses</span>
+          <span>✓ Urgencias en el día</span>
+        </div>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:12px;">Solicita tu primera cita</h3>
+        <input id="pName" type="text" placeholder="Nombre y apellido" />
+        <input id="pPhone" type="tel" placeholder="Teléfono / WhatsApp" />
+        <select id="pTreat">
+          <option>Limpieza y revisión general</option>
+          <option>Ortodoncia invisible</option>
+          <option>Implantes dentales</option>
+          <option>Blanqueamiento LED</option>
+        </select>
+        <button class="btn" style="width:100%;" id="pBtn">Pedir valoración gratis</button>
+        <div class="ok" id="pOk"></div>
+      </div>
+    </header>
+
+    <h2 style="font-size:26px; font-weight:800;">Tratamientos principales</h2>
+    <div class="grid">
+      <div class="card"><h4>🦷 Implantes Dentales</h4><p style="color:var(--muted);font-size:14px;margin-top:6px;">Escáner 3D sin moldes incómodos y garantía de por vida en titanio certificado.</p></div>
+      <div class="card"><h4>✨ Ortodoncia Invisible</h4><p style="color:var(--muted);font-size:14px;margin-top:6px;">Alineadores transparentes removibles con simulación digital del resultado final.</p></div>
+      <div class="card"><h4>🩺 Estética y Blanqueamiento</h4><p style="color:var(--muted);font-size:14px;margin-top:6px;">Carillas de porcelana ultrafinas y blanqueamiento clínico seguro en 1 sesión.</p></div>
+    </div>
+
+    <h2 style="font-size:24px; font-weight:800; margin-bottom:14px;">Preguntas frecuentes</h2>
+    <details open><summary>¿Atienden urgencias dentales el mismo día?</summary><p>Sí, reservamos huecos diarios exclusivos para dolor agudo, fracturas o urgencias.</p></details>
+    <details><summary>¿Cómo puedo confirmar o cambiar mi cita?</summary><p>Directamente por WhatsApp o teléfono sin esperas ni formularios largos.</p></details>
+    <div style="height:48px;"></div>
+  </div>
+  <script>
+    document.getElementById('pBtn').addEventListener('click', () => {
+      const n = document.getElementById('pName').value.trim() || "Paciente";
+      const t = document.getElementById('pTreat').value;
+      const ok = document.getElementById('pOk');
+      ok.style.display = 'block';
+      ok.innerHTML = `✅ Solicitud simulada para <strong>${n}</strong> (${t}). En la web real del cliente, este lead llega instantáneamente a su correo y WhatsApp.`;
+    });
+  </script>
+</body>
+</html>

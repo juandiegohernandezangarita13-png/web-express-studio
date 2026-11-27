@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brasa &amp; Fuego Bistro — Carta Digital &amp; Reservas (Demo)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#140d0b; --card:#1f1411; --accent:#ea580c; --text:#faf5f0; --muted:#bfa99f; --border:#36221c; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',sans-serif; background:var(--bg); color:var(--text); line-height:1.6; }
+    .topbar { background:#29150f; border-bottom:1px solid var(--border); padding:10px 20px; text-align:center; font-size:13px; color:#fdba74; }
+    .topbar a { color:#fff; font-weight:700; margin-left:10px; }
+    .wrap { max-width:960px; margin:0 auto; padding:0 20px; }
+    header { padding:68px 0 48px; text-align:center; }
+    h1 { font-family:'Playfair Display',serif; font-size:clamp(34px,6vw,54px); margin-bottom:12px; }
+    .sub { color:var(--muted); max-width:540px; margin:0 auto 24px; }
+    .tabs { display:flex; justify-content:center; gap:10px; flex-wrap:wrap; margin:24px 0; }
+    .tab { background:var(--card); border:1px solid var(--border); color:var(--text); padding:9px 18px; border-radius:999px; cursor:pointer; font-weight:600; font-size:14px; }
+    .tab.active { background:var(--accent); border-color:var(--accent); }
+    .menu-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin-bottom:48px; }
+    .dish { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px; }
+    .d-top { display:flex; justify-content:space-between; margin-bottom:6px; font-weight:700; }
+    .d-price { color:#fb923c; }
+    .d-desc { color:var(--muted); font-size:13px; }
+    .reserve { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; margin-bottom:56px; text-align:center; }
+    .btn { background:var(--accent); color:#fff; border:none; padding:13px 24px; border-radius:10px; font-weight:700; cursor:pointer; font-size:15px; }
+  </style>
+</head>
+<body>
+  <div class="topbar">⚡ DEMO INTERACTIVA — Tu carta digital + reservas sin comisiones en 24h <a href="../index.html">← Volver al portafolio</a></div>
+  <div class="wrap">
+    <header>
+      <h1>Brasa &amp; Fuego Bistro</h1>
+      <p class="sub">Cocina a la leña, cortes madurados y cócteles de autor. Reserva tu mesa en segundos sin intermediarios.</p>
+    </header>
+
+    <div class="tabs">
+      <button class="tab active" data-cat="all">Toda la carta</button>
+      <button class="tab" data-cat="brasa">A la Brasa</button>
+      <button class="tab" data-cat="entrantes">Entrantes</button>
+      <button class="tab" data-cat="bebidas">Cócteles</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+      <div class="dish" data-cat="brasa"><div class="d-top"><span>Entrecot Madurado 35 días</span><span class="d-price">€24</span></div><p class="d-desc">300g a la brasa de encina, patatas confitadas y chimichurri casero.</p></div>
+      <div class="dish" data-cat="brasa"><div class="d-top"><span>Burger Doble Smash Brasa</span><span class="d-price">€15</span></div><p class="d-desc">Pan brioche, cheddar curado, cebolla caramelizada y salsa ahumada.</p></div>
+      <div class="dish" data-cat="entrantes"><div class="d-top"><span>Provolone Fundido al Orégano</span><span class="d-price">€11</span></div><p class="d-desc">Servido en sartén de hierro con tomate confitado y pan artesanal.</p></div>
+      <div class="dish" data-cat="entrantes"><div class="d-top"><span>Tacos de Costilla Desmechada</span><span class="d-price">€13</span></div><p class="d-desc">3 piezas con salsa de mango picante, cilantro fresco y lima.</p></div>
+      <div class="dish" data-cat="bebidas"><div class="d-top"><span>Smoky Old Fashioned</span><span class="d-price">€10</span></div><p class="d-desc">Bourbon infusionado, sirope de arce y toque ahumado de roble.</p></div>
+      <div class="dish" data-cat="bebidas"><div class="d-top"><span>Limonada de Maracuyá</span><span class="d-price">€5</span></div><p class="d-desc">Natural, refrescante, con hierbabuena recién cortada.</p></div>
+    </div>
+
+    <div class="reserve">
+      <h2 style="font-family:'Playfair Display',serif; margin-bottom:10px;">Reserva tu mesa hoy</h2>
+      <p style="color:var(--muted); margin-bottom:18px;">Martes a Domingo • 13:00 – 23:30 • ⭐ 4.8 en Google Maps</p>
+      <button class="btn" onclick="alert('En la web real del restaurante, este botón abre WhatsApp o su sistema de reservas directamente.')">Reservar mesa ahora →</button>
+    </div>
+  </div>
+  <script>
+    document.querySelectorAll('.tab').forEach(t => {
+      t.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+        t.classList.add('active');
+        const cat = t.dataset.cat;
+        document.querySelectorAll('.dish').forEach(d => {
+          d.style.display = (cat === 'all' || d.dataset.cat === cat) ? 'block' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>
